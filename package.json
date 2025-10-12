@@ -1,7 +1,7 @@
 {
   "name": "vellum-sidebar",
   "version": "0.0.1",
-  "description": "Floating side bar custom element",
+  "description": "Floating sidebar custom element",
   "main": "vellum-sidebar.js",
   "module": "vellum-sidebar.js",
   "type": "module",

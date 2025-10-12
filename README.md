@@ -1,6 +1,6 @@
 # \<vellum-sidebar> [![Test](https://github.com/grislyeye/vellum-sidebar/actions/workflows/test.yml/badge.svg)](https://github.com/grislyeye/vellum-sidebar/actions/workflows/test.yml)
 
-A custom element for a floating sidebar.
+Floating sidebar custom element.
 
 **[Demo](https://grislyeye.github.io/vellum-sidebar/)** |
 **[Developer Guide](CONTRIBUTING.md)**
