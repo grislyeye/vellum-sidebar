@@ -1,21 +1,21 @@
 {
-  "name": "vellum-doc",
-  "version": "0.10.2",
-  "description": "A simple custom element for web publishing",
-  "main": "vellum-doc.js",
-  "module": "vellum-doc.js",
+  "name": "vellum-sidebar",
+  "version": "0.0.1",
+  "description": "Floating side bar custom element",
+  "main": "vellum-sidebar.js",
+  "module": "vellum-sidebar.js",
   "type": "module",
   "scripts": {
     "lint": "eslint src/ && npx prettier . --check && npx stylelint src/**/*.css && lit-analyzer src",
     "lint:fix": "npx prettier . --write",
-    "clean": "rm -rf docs vellum-doc.js vellum-doc.js.map",
+    "clean": "rm -rf docs vellum-sidebar.js vellum-sidebar.js.map",
     "build": "npm run clean && npm run build:prod",
     "start": "npm run build:watch",
-    "build:prod": "npm run build:analyze && tsc && esbuild src/vellum-doc.ts --bundle --minify --sourcemap=external --outfile=vellum-doc.js --loader:.svg=text --loader:.css=text",
-    "build:dev": "tsc && esbuild src/vellum-doc.ts --bundle --outfile=vellum-doc.js --loader:.svg=text --loader:.css=text",
-    "build:watch": "tsc && esbuild src/vellum-doc.ts --bundle --watch --outfile=vellum-doc.js --servedir=./ --loader:.svg=text --loader:.css=text",
+    "build:prod": "npm run build:analyze && tsc && esbuild src/vellum-sidebar.ts --bundle --minify --sourcemap=external --outfile=vellum-sidebar.js --loader:.svg=text --loader:.css=text",
+    "build:dev": "tsc && esbuild src/vellum-sidebar.ts --bundle --outfile=vellum-sidebar.js --loader:.svg=text --loader:.css=text",
+    "build:watch": "tsc && esbuild src/vellum-sidebar.ts --bundle --watch --outfile=vellum-sidebar.js --servedir=./ --loader:.svg=text --loader:.css=text",
     "build:analyze": "lit-analyzer src && cem analyze --litelement",
-    "build:docs": "npm run build:dev && mkdir docs && cp vellum-doc.js index.html docs/",
+    "build:docs": "npm run build:dev && mkdir docs && cp vellum-sidebar.js index.html docs/",
     "prepublishOnly": "npm run build"
   },
   "keywords": [
@@ -23,13 +23,11 @@
     "lit-element",
     "typescript",
     "lit",
-    "publishing",
     "vellum"
   ],
   "author": "Ric Wood <ric@grislyeye.com>",
   "license": "BSD-3-Clause",
   "dependencies": {
-    "@sindresorhus/slugify": "^3.0.0",
     "lit": "^3.3.1"
   },
   "devDependencies": {

@@ -4,9 +4,9 @@
 /docs/
 custom-elements.json
 # top level source
-vellum-doc.js
-vellum-doc.js.map
-vellum-doc.d.ts
-vellum-doc.d.ts.map
+vellum-sidebar.js
+vellum-sidebar.js.map
+vellum-sidebar.d.ts
+vellum-sidebar.d.ts.map
 # only generated for size check
-vellum-doc.bundled.js
+vellum-sidebar.bundled.js
