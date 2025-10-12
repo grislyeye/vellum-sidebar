@@ -17,7 +17,7 @@ Include the `<script>` in your markup:
 ```html
 <script
   type="module"
-  src="https://www.unpkg.com/vellum-sidebar@0.0.1/vellum-vellum-sidebar.js"></script>
+  src="https://www.unpkg.com/vellum-sidebar@0.0.1/vellum-sidebar.js"></script>
 ```
 
 Or, if you host the script as part of your project (recommended):
