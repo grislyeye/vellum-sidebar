@@ -9,7 +9,7 @@ import toggleIcon from './hamburger-circle.svg'
 import '@lion/ui/define/lion-drawer.js'
 
 @customElement('vellum-sidebar')
-export class VellumSideBar extends LitElement {
+export class VellumSidebar extends LitElement {
   static override styles = unsafeCSS(styles)
 
   private get drawer(): LionDrawer | null {
@@ -95,6 +95,6 @@ export class VellumSideBar extends LitElement {
 
 declare global {
   interface HTMLElementTagNameMap {
-    'vellum-sidebar': VellumSideBar
+    'vellum-sidebar': VellumSidebar
   }
 }
