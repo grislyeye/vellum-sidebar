@@ -1055,7 +1055,7 @@
   customElements.define("lion-drawer", LionDrawer);
 
   // src/vellum-sidebar.ts
-  var VellumSideBar = class extends i4 {
+  var VellumSidebar = class extends i4 {
     get drawer() {
       return this.renderRoot.querySelector("#drawer");
     }
@@ -1124,10 +1124,10 @@
       }
     }
   };
-  VellumSideBar.styles = r(vellum_sidebar_default);
-  VellumSideBar = __decorateClass([
+  VellumSidebar.styles = r(vellum_sidebar_default);
+  VellumSidebar = __decorateClass([
     t3("vellum-sidebar")
-  ], VellumSideBar);
+  ], VellumSidebar);
 })();
 /*! Bundled license information:
 
